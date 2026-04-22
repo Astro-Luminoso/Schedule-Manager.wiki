@@ -36,4 +36,14 @@
 
 [DELETE /events/{id}](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/DELETE--events-%7Bid%7D)
 
+### Comments
+
+[POST /comment]()
+
+[GET /comment]()
+
+[PATCH /comment/{id}]()
+
+[DELETE /comment{id}]()
+
 -- END OF DOCUMENT --
