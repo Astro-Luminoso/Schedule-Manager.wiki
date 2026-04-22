@@ -1,0 +1,30 @@
+# 1. 개요
+
+아래는 각각의 end-point 에 대한 명세서이다.
+
+본 API는 localhost에 돌아가는 것을 기준으로 작성하였다.
+
+### URL `http://localhost:8080`
+
+### Auth
+
+[POST /login]()
+[POST /logout]()
+[POST /register]()
+
+### Users
+
+[GET /users]()
+[GET /users/{id}]()
+[PUT /users/{id}]()
+[DELETE /users/{id}]()
+
+### Events
+
+[POST /events]()
+[GET /events?author="author name"]()
+[GET /events/{id}]()
+[PATCH /events/{id}]()
+[DELETE /events/{id}]()
+
+-- END OF DOCUMENT --
