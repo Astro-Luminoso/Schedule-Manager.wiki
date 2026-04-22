@@ -9,22 +9,31 @@
 ### Auth
 
 [POST /login]()
+
 [POST /logout]()
+
 [POST /register]()
 
 ### Users
 
 [GET /users]()
+
 [GET /users/{id}]()
+
 [PUT /users/{id}]()
+
 [DELETE /users/{id}]()
 
 ### Events
 
 [POST /events]()
+
 [GET /events?author="author name"]()
+
 [GET /events/{id}]()
+
 [PATCH /events/{id}]()
+
 [DELETE /events/{id}]()
 
 -- END OF DOCUMENT --
