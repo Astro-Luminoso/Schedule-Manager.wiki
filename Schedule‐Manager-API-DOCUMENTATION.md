@@ -20,7 +20,7 @@
 
 [GET /users/{id}](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/GET--users-%7Bid%7D)
 
-[PUT /users/{id}]()
+[PUT /users/{id}](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/PUT-users-%7Bid%7D)
 
 [DELETE /users/{id}]()
 
