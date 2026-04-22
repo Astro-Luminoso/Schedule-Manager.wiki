@@ -18,7 +18,7 @@
 
 [GET /users](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/GET--users)
 
-[GET /users/{id}]()
+[GET /users/{id}](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/GET--users-%7Bid%7D)
 
 [PUT /users/{id}]()
 
