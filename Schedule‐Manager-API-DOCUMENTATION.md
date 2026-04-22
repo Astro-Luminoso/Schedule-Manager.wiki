@@ -34,6 +34,6 @@
 
 [PATCH /events/{id}](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/PATCH-events-%7Bid%7D)
 
-[DELETE /events/{id}]()
+[DELETE /events/{id}](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/DELETE--events-%7Bid%7D)
 
 -- END OF DOCUMENT --
