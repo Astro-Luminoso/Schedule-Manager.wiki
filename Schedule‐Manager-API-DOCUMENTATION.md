@@ -22,11 +22,11 @@
 
 [PUT /users/{id}](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/PUT-users-%7Bid%7D)
 
-[DELETE /users/{id}]()
+[DELETE /users/{id}]() <- 수정해야함
 
 ### Events
 
-[POST /events]()
+[POST /events](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/POST--events)
 
 [GET /events?author="author name"]()
 
