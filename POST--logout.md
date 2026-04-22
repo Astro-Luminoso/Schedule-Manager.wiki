@@ -21,11 +21,9 @@
 #### n/a
 
 ### 🔹 Request Body
-```json
 
 #### n/a
 
-```
 ## 3. Response
 #### Success<br />Status Code: `204 No Content`
 
