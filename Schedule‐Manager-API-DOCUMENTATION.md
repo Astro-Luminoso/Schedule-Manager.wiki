@@ -30,7 +30,7 @@
 
 [GET /events](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/GET--events)
 
-[GET /events/{id}]()
+[GET /events/{id}](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/GET--events-%7Bid%7D)
 
 [PATCH /events/{id}]()
 
