@@ -16,7 +16,7 @@
 
 ### Users
 
-[GET /users]()
+[GET /users](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/GET--users)
 
 [GET /users/{id}]()
 
