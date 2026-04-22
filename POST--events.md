@@ -7,6 +7,7 @@ API DOC TEMPLATE
 | **Endpoint** | `/events` |
 
 #### 설명
+
 - 신규 일정 등록
 
 ---
@@ -20,20 +21,13 @@ API DOC TEMPLATE
 
 ### 🔹 Path / Query Parameters
 
-1. Query Parameters
-
-| 항목 | 내용 | 필수 |
-| :--- | :--- | :--- |
-| **author** | 작성자 이름 |   |
-
+#n/a
 
 ### 🔹 Request Body
 ```json
 {
     "title": "Event Title", 
     "description": "Event Description", 
-    "author": "Name of Author", 
-    "password": "password"
 }, 
 
 ```
@@ -49,9 +43,11 @@ API DOC TEMPLATE
 ### 🔹 Response Body
 ```json
 {
+    "id": 1
     "title": "Event Title", 
     "description": "Event Description", 
-    "author": "Name of Author", 
+    "date": "260422",
+    "authorName": "author name" 
 }
 ```
 
@@ -61,6 +57,7 @@ API DOC TEMPLATE
 
 | Status | Description | 설명 |
 | :--- | :--- | :--- |
-| `403` | Forbidden | Request 바디의 값이 하나라도 비어 있는 경우 |
+| `401` | Unauthorized | Session key가 없는경우 |
+| `400` | Unauthorized | request body 내 값이 유효하지 않는 경우 |
 
 -- END OF DOCUMENTATION --
