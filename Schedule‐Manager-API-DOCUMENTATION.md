@@ -28,7 +28,7 @@
 
 [POST /events](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/POST--events)
 
-[GET /events](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/GET--event)
+[GET /events](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/GET--events)
 
 [GET /events/{id}]()
 
