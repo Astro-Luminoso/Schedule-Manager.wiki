@@ -54,6 +54,6 @@
 
 | Status | Description | 설명 |
 | :--- | :--- | :--- |
-| `403` | Forbidden | Request 바디의 값이 하나라도 비어 있는 경우 |
+| `404` | Not Found | 일정 고유번호가 유효하지 않는 경우 |
 
 -- END OF DOCUMENTATION --
