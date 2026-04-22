@@ -49,9 +49,11 @@
 ### 🔹 Response Body
 ```json
 {
-    "title": "Event Title", 
-    "description": "Event Description", 
-    "author": "Name of Author", 
+    "id": 1, 
+    "userName": "user name", 
+    "email": "user@domain.com",
+    "date": "260422" 
+
 }
 ```
 
@@ -61,8 +63,8 @@
 
 | Status | Description | 설명 |
 | :--- | :--- | :--- |
-| `403` | Forbidden | Request 바디의 값이 하나라도 비어 있는 경우 |
-| `403` | Forbidden | Request 바디의 값이 하나라도 비어 있는 경우 |
-| `403` | Forbidden | Request 바디의 값이 하나라도 비어 있는 경우 |
+| `400` | Bad Request | Request 바디의 값이 하나라도 비어 있는 경우 혹은 기존 비밀번호 불일치 |
+| `403` | Forbidden | 세션 사용자와 대상 id 불일치 |
+| `404` | Forbidden | 대상 사용자 없음 |
 
 -- END OF DOCUMENTATION --
