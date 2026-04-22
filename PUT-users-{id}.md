@@ -64,7 +64,8 @@
 | Status | Description | 설명 |
 | :--- | :--- | :--- |
 | `400` | Bad Request | Request 바디의 값이 하나라도 비어 있는 경우 혹은 기존 비밀번호 불일치 |
+| `401` | Unauthorized | 세션 키 없음 |
 | `403` | Forbidden | 세션 사용자와 대상 id 불일치 |
-| `404` | Forbidden | 대상 사용자 없음 |
+| `404` | Not Found | 대상 사용자 없음 |
 
 -- END OF DOCUMENTATION --
