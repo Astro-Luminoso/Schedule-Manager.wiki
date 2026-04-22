@@ -43,7 +43,6 @@
 {
     "id": 1,
     "content": "comment content", 
-    "eventId": 1,
     "author": {
         "id": 1,
         "userName": "user name",
