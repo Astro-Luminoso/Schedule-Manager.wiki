@@ -38,12 +38,12 @@
 
 ### Comments
 
-[POST /comment]()
+[POST /comments]()
 
-[GET /comment]()
+[GET /comments]()
 
-[PATCH /comment/{id}]()
+[PATCH /comments/{id}]()
 
-[DELETE /comment{id}]()
+[DELETE /comments/{id}]()
 
 -- END OF DOCUMENT --
