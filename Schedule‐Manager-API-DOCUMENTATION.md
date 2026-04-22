@@ -10,7 +10,7 @@
 
 [POST /login](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/POST--login)
 
-[POST /logout]()
+[POST /logout](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/POST--logout)
 
 [POST /register](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/POST--register)
 
