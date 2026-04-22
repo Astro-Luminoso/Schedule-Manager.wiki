@@ -38,7 +38,7 @@
 
 ### Comments
 
-[POST /comments]()
+[POST /comments](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/POST-comments)
 
 [GET /comments]()
 
