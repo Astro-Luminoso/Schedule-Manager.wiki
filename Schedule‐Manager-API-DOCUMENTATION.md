@@ -8,7 +8,7 @@
 
 ### Auth
 
-[POST /login]()
+[POST /login](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/POST--login)
 
 [POST /logout]()
 
