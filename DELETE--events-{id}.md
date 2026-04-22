@@ -46,7 +46,6 @@
 | :--- | :--- | :--- |
 | `404` | Not Found | Request 바디의 값이 하나라도 비어 있는 경우 |
 | `401` | Unauthorized | session key가 존재하지 않는 경우 |
-| `400` | Bad Request | request body내 데이터가 유효성 검증에 통과하지 않는 경우 |
 | `403` | Forbidden | 이벤트 작성자와 session 이용자가 다른 경우 |
 
 -- END OF DOCUMENTATION --
