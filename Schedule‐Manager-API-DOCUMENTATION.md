@@ -40,7 +40,7 @@
 
 [POST /comments](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/POST-comments)
 
-[GET /comments]()
+[GET /comments](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/GET:-comments)
 
 [PATCH /comments/{id}]()
 
