@@ -46,7 +46,7 @@
 {
     "id": 1,
     "content": "bla bla bla...",
-    client: 1
+    "client": 1
 }
 ```
 
