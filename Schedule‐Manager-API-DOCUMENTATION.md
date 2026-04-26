@@ -44,6 +44,6 @@
 
 [PATCH /comments/{id}](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/PATCH--comments-%7Bid%7D)
 
-[DELETE /comments/{id}]()
+[DELETE /comments/{id}](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/DELETE:--comments-%7Bid%7D)
 
 -- END OF DOCUMENT --
