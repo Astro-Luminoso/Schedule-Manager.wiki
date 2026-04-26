@@ -56,7 +56,9 @@
 
 | Status | Description | 설명 |
 | :--- | :--- | :--- |
-| `403` | Forbidden | Request 바디의 값이 하나라도 비어 있는 경우 |
-| `403` | Forbidden | Request 바디의 값이 하나라도 비어 있는 경우 |
+| `400` | Forbidden | Request 바디의 값이 유효하지 않는 경우 |
+| `404` | NotFound | 유효한 댓글 고유변호가 아닌경우 |
+| `403` | Forbidden | 댓글 주인 고유번호와 세션 고유번호가 다를 경우 |
+| `401` | Unauthorized | 세션 정보 없음 혹은 유효하지 않음 |
 
 -- END OF DOCUMENTATION --
