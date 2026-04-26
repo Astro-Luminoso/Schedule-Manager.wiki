@@ -42,7 +42,7 @@
 
 [GET /comments](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/GET:-comments)
 
-[PATCH /comments/{id}]()
+[PATCH /comments/{id}](https://github.com/Astro-Luminoso/Schedule-Manager/wiki/PATCH--comments-%7Bid%7D)
 
 [DELETE /comments/{id}]()
 
